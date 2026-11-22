@@ -1,0 +1,29 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Large model weights & checkpoints (exceed GitHub 100 MB limit / reproducible)
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.onnx
+models/
+
+# Datasets & raw parquets (download/generate via scripts)
+datasets/
+*.parquet
+
+# Generated submission bundle (rebuild via scripts/build_submission_bundle.py)
+G29_CV_Project_Submission/
+G29_CV_Project_Submission.zip
+
+# Training runs & temporary outputs
+runs/
+*.log
+.DS_Store
+Thumbs.db

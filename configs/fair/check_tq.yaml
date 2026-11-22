@@ -1,0 +1,5 @@
+path: .
+train: datasets/synth/F_tq_tiled/images
+val: datasets/synth/F_tq_tiled/images
+names:
+  0: wheat_head

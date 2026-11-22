@@ -1,0 +1,5 @@
+path: C:/Users/DELL/OneDrive/Desktop/CV/Project
+train: datasets/gwhd_doda/images/stress_1_dense_occlusion
+val: datasets/gwhd_doda/images/stress_1_dense_occlusion
+names:
+  0: wheat_head

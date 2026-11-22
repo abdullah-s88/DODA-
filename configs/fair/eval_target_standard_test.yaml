@@ -1,0 +1,5 @@
+path: C:/Users/DELL/OneDrive/Desktop/CV/Project
+train: datasets/gwhd_doda/images/target_standard_test
+val: datasets/gwhd_doda/images/target_standard_test
+names:
+  0: wheat_head

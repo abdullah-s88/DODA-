@@ -1,0 +1,5 @@
+path: C:/Users/DELL/OneDrive/Desktop/CV/Project
+train: datasets/gwhd_doda/images/stress_2_tiny_multiscale
+val: datasets/gwhd_doda/images/stress_2_tiny_multiscale
+names:
+  0: wheat_head

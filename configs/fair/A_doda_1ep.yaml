@@ -1,0 +1,5 @@
+path: C:/Users/DELL/OneDrive/Desktop/CV/Project
+train: ['datasets/synth/A_doda_baseline/images']
+val: datasets/gwhd_doda/images/source_val
+names:
+  0: wheat_head

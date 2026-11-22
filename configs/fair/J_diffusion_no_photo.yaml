@@ -1,0 +1,5 @@
+path: C:/Users/DELL/OneDrive/Desktop/CV/Project
+train: ['datasets/synth/J_diffusion_no_photo/images', 'datasets/gwhd_doda/images/source_train']
+val: datasets/gwhd_doda/images/source_val
+names:
+  0: wheat_head
